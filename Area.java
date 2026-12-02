@@ -32,7 +32,7 @@ public class Area {
                 System.out.print("Ingrese el radio de el circulo: ");
                 double radio = scanner.nextDouble();
                 double Area = Math.PI * radio * radio;
-                System.out.println("El area del circulo es: "+ area);
+                System.out.println("El area del circulo es: "+ Area);
                 break;
             default:
                 System.out.println("Opcion invalida");
